@@ -32,7 +32,7 @@ void ColdAudioProcessorEditor::setupSlider (juce::Slider& slider, juce::Label& l
 
     label.setText (text, juce::dontSendNotification);
     label.setJustificationType (juce::Justification::centred);
-    label.setFont (juce::Font (12.0f, juce::Font::bold));
+    label.setFont (juce::FontOptions (12.0f, juce::Font::bold));
     label.setColour (juce::Label::textColourId, juce::Colour::fromRGB (190, 215, 235));
     addAndMakeVisible (label);
 }
@@ -48,11 +48,11 @@ void ColdAudioProcessorEditor::paint (juce::Graphics& g)
     g.drawRoundedRectangle (getLocalBounds().toFloat().reduced (10.0f), 10.0f, 1.5f);
 
     g.setColour (juce::Colours::white);
-    g.setFont (juce::Font (28.0f, juce::Font::bold));
+    g.setFont (juce::FontOptions (28.0f, juce::Font::bold));
     g.drawText ("COLD", 0, 24, getWidth(), 36, juce::Justification::centred);
 
     g.setColour (juce::Colour::fromRGB (130, 175, 215));
-    g.setFont (juce::Font (12.0f));
+    g.setFont (juce::FontOptions (12.0f));
     g.drawText ("AUDIO UNIT REVERB", 0, 56, getWidth(), 18, juce::Justification::centred);
 }
 
